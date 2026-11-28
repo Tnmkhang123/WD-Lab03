@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VietBook | Xác Nhận Đăng Ký Hồ Sơ Sách</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .result-wrapper {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .result-box {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 40px;
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .check-mark {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-size: 32px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      border: 2px solid #a7f3d0;
+    }
+    .result-box h1 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .result-box p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .result-note {
+      background: #f1f5f9;
+      border-left: 4px solid var(--blue);
+      border-radius: 6px;
+      padding: 12px 16px;
+      font-size: 13px;
+      text-align: left;
+      color: var(--slate);
+      margin-bottom: 28px;
+    }
+    .action-links {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">📚</span>
+        <span class="brand-text">
+          <strong>VietBook</strong>
+          <small>SMART LIBRARY HUB</small>
+        </span>
+      </a>
+      <div class="header-meta">
+        <a class="btn btn-outline btn-sm" href="index.html">← Trang chủ</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container result-wrapper">
+    <div class="result-box">
+      <div class="check-mark">✓</div>
+      <span class="overline">HỆ THỐNG XÁC NHẬN</span>
+      <h1>Đã ghi nhận thông tin sách!</h1>
+      <p>Hồ sơ tác phẩm mới đã vượt qua kiểm tra HTML5 validation và được chuyển tiếp sang trang thông báo tĩnh.</p>
+      
+      <div class="result-note">
+        <strong>Lưu ý kỹ thuật:</strong> Ứng dụng VietBook được xây dựng 100% bằng HTML5 và CSS thuần (không có JavaScript, backend hay database). Dữ liệu tệp ảnh không được tải lên máy chủ và kho lưu trữ vẫn giữ nguyên 10 đầu sách ban đầu.
+      </div>
+
+      <div class="action-links">
+        <a class="btn btn-primary" href="index.html#catalog">← Quay lại tủ sách</a>
+        <a class="btn btn-outline" href="index.html#add-book">Đăng ký sách khác</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>VietBook</strong> · Phần 2: Xây dựng ứng dụng quản lý mới (HTML5 &amp; CSS Only).</p>
+      <p>Thực hiện: Trần Nguyễn Minh Khang (24110181).</p>
+    </div>
+  </footer>
+</body>
+</html>

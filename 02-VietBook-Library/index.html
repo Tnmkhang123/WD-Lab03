@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VietBook — Hệ thống quản lý thư viện và tủ sách cá nhân thông minh bằng HTML5 và CSS thuần." />
+  <title>VietBook | Hệ Thống Quản Lý Thư Viện &amp; Tủ Sách Tri Thức</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">📚</span>
+        <span class="brand-text">
+          <strong>VietBook</strong>
+          <small>SMART LIBRARY HUB</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="Điều hướng chính">
+        <a class="nav-item active" href="#overview">Tổng quan</a>
+        <a class="nav-item" href="#catalog">Tủ sách (10)</a>
+        <a class="nav-item" href="#categories">Thể loại</a>
+        <a class="nav-item" href="#add-book">Thêm sách mới</a>
+      </nav>
+
+      <div class="header-meta">
+        <span class="offline-pill"><span class="status-dot" aria-hidden="true"></span>Ngoại tuyến 100%</span>
+        <a class="btn btn-primary btn-sm" href="#add-book">＋ Nhập sách</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <!-- 1. HERO SECTION -->
+    <section id="overview" class="hero-block" aria-label="Giới thiệu VietBook">
+      <div class="hero-content">
+        <span class="hero-badge">HỆ THỐNG QUẢN LÝ TỦ SÁCH CÁ NHÂN &amp; THƯ VIỆN</span>
+        <h1>Quản lý &amp; tra cứu <em>tủ sách tri thức</em> trực quan và thông minh.</h1>
+        <p>Giải pháp lưu trữ, phân loại theo thể loại, đối chiếu vị trí kệ và quản lý trạng thái mượn sách cho 10 tác phẩm kinh điển hoàn toàn bằng HTML5 &amp; CSS thuần không cần Internet.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">📖 Khám phá 10 đầu sách</a>
+          <a class="btn btn-outline" href="#categories">Xem 04 thể loại ↗</a>
+        </div>
+      </div>
+
+      <figure class="hero-featured-book">
+        <div class="featured-media">
+          <img src="assets/book-01.jpeg" alt="Bìa sách Số Đỏ - Vũ Trọng Phụng" width="480" height="680" />
+        </div>
+        <figcaption class="featured-tag">
+          <div class="tag-header">
+            <span class="badge-code">TIÊU ĐIỂM · BK-01</span>
+            <span class="status-badge available">● Còn sách</span>
+          </div>
+          <strong>Số Đỏ (Vũ Trọng Phụng)</strong>
+          <p>Kệ: VH-01 · 260 trang · NXB Văn Học (1936)</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. KPI STRIP -->
+    <section class="kpi-strip" aria-label="Thống kê thư viện">
+      <div class="kpi-card">
+        <span class="kpi-code">01</span>
+        <div><strong>10</strong><p>Đầu sách lưu trữ</p></div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-code">02</span>
+        <div><strong>04</strong><p>Nhóm thể loại chính</p></div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-code">03</span>
+        <div><strong>08</strong><p>Tác giả tiêu biểu</p></div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-code">04</span>
+        <div><strong>100%</strong><p>Ngoại tuyến cục bộ</p></div>
+      </div>
+    </section>
+
+    <!-- 3. CATALOG & CSS FILTER -->
+    <section id="catalog" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="overline">DANH MỤC THƯ VIỆN</span>
+          <h2>Kho sách chọn lọc <span class="count-pill">10 cuốn</span></h2>
+          <p>Lọc theo thể loại bằng bộ lọc CSS thuần `:checked` hoặc nhấn vào thẻ để xem thông số chi tiết và vị trí kệ.</p>
+        </div>
+        <a class="text-link" href="#add-book">＋ Đăng ký sách mới vào kho</a>
+      </div>
+
+      <div class="filter-wrap">
+        <input class="filter-input" type="radio" name="cat-filter" id="cat-all" checked />
+        <input class="filter-input" type="radio" name="cat-filter" id="cat-lit" />
+        <input class="filter-input" type="radio" name="cat-filter" id="cat-sci" />
+        <input class="filter-input" type="radio" name="cat-filter" id="cat-skills" />
+        <input class="filter-input" type="radio" name="cat-filter" id="cat-history" />
+
+        <div class="filter-tabs" role="group" aria-label="Lọc theo thể loại">
+          <label for="cat-all">Tất cả sách <span>10</span></label>
+          <label for="cat-lit">Văn học Việt Nam <span>05</span></label>
+          <label for="cat-sci">Khoa học &amp; Vũ trụ <span>01</span></label>
+          <label for="cat-skills">Kỹ năng &amp; Triết lý <span>03</span></label>
+          <label for="cat-history">Lịch sử &amp; Xã hội <span>01</span></label>
+        </div>
+
+        <div class="book-grid">
+          <!-- BK-01 -->
+          <article class="book-card" data-category="lit">
+            <a class="book-thumb" href="#book-1" aria-label="Xem chi tiết Số Đỏ">
+              <img src="assets/book-01.jpeg" alt="Bìa sách Số Đỏ" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-01</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Văn học hiện thực</span>
+                <h3>Số Đỏ</h3>
+                <p class="author">Tác giả: Vũ Trọng Phụng (1936)</p>
+                <p class="shelf">Vị trí: <strong>Kệ VH-01</strong> · 260 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-1">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-02 -->
+          <article class="book-card" data-category="lit">
+            <a class="book-thumb" href="#book-2" aria-label="Xem chi tiết Dế Mèn Phiêu Lưu Ký">
+              <img src="assets/book-02.jpeg" alt="Bìa sách Dế Mèn Phiêu Lưu Ký" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-02</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Văn học thiếu nhi</span>
+                <h3>Dế Mèn Phiêu Lưu Ký</h3>
+                <p class="author">Tác giả: Tô Hoài (1941)</p>
+                <p class="shelf">Vị trí: <strong>Kệ TN-02</strong> · 180 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-2">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-03 -->
+          <article class="book-card" data-category="lit">
+            <a class="book-thumb" href="#book-3" aria-label="Xem chi tiết Nỗi Buồn Chiến Tranh">
+              <img src="assets/book-03.jpeg" alt="Bìa sách Nỗi Buồn Chiến Tranh" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-03</span>
+              <span class="status-badge borrowed">○ Đang mượn</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Văn học chiến tranh</span>
+                <h3>Nỗi Buồn Chiến Tranh</h3>
+                <p class="author">Tác giả: Bảo Ninh (1991)</p>
+                <p class="shelf">Vị trí: <strong>Kệ VH-03</strong> · 320 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-3">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Đặt trước</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-04 -->
+          <article class="book-card" data-category="lit">
+            <a class="book-thumb" href="#book-4" aria-label="Xem chi tiết Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+              <img src="assets/book-04.jpeg" alt="Bìa sách Tôi Thấy Hoa Vàng Trên Cỏ Xanh" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-04</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Tuổi thơ &amp; Quê hương</span>
+                <h3>Tôi Thấy Hoa Vàng Trên Cỏ Xanh</h3>
+                <p class="author">Tác giả: Nguyễn Nhật Ánh (2010)</p>
+                <p class="shelf">Vị trí: <strong>Kệ VH-04</strong> · 380 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-4">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-05 -->
+          <article class="book-card" data-category="lit">
+            <a class="book-thumb" href="#book-5" aria-label="Xem chi tiết Đất Rừng Phương Nam">
+              <img src="assets/book-05.jpeg" alt="Bìa sách Đất Rừng Phương Nam" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-05</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Phiêu lưu &amp; Miền Tây</span>
+                <h3>Đất Rừng Phương Nam</h3>
+                <p class="author">Tác giả: Đoàn Giỏi (1957)</p>
+                <p class="shelf">Vị trí: <strong>Kệ VH-05</strong> · 290 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-5">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-06 -->
+          <article class="book-card" data-category="sci">
+            <a class="book-thumb" href="#book-6" aria-label="Xem chi tiết Lược Sử Thời Gian">
+              <img src="assets/book-06.jpeg" alt="Bìa sách Lược Sử Thời Gian" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-06</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Khoa học vũ trụ</span>
+                <h3>Lược Sử Thời Gian</h3>
+                <p class="author">Tác giả: Stephen Hawking (1988)</p>
+                <p class="shelf">Vị trí: <strong>Kệ KH-01</strong> · 310 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-6">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-07 -->
+          <article class="book-card" data-category="skills">
+            <a class="book-thumb" href="#book-7" aria-label="Xem chi tiết Nhà Giả Kim">
+              <img src="assets/book-07.jpeg" alt="Bìa sách Nhà Giả Kim" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-07</span>
+              <span class="status-badge borrowed">○ Đang mượn</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Triết lý cuộc sống</span>
+                <h3>Nhà Giả Kim</h3>
+                <p class="author">Tác giả: Paulo Coelho (1988)</p>
+                <p class="shelf">Vị trí: <strong>Kệ KN-01</strong> · 225 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-7">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Đặt trước</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-08 -->
+          <article class="book-card" data-category="skills">
+            <a class="book-thumb" href="#book-8" aria-label="Xem chi tiết Đắc Nhân Tâm">
+              <img src="assets/book-08.jpeg" alt="Bìa sách Đắc Nhân Tâm" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-08</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Nghệ thuật giao tiếp</span>
+                <h3>Đắc Nhân Tâm</h3>
+                <p class="author">Tác giả: Dale Carnegie (1936)</p>
+                <p class="shelf">Vị trí: <strong>Kệ KN-02</strong> · 320 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-8">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-09 -->
+          <article class="book-card" data-category="history">
+            <a class="book-thumb" href="#book-9" aria-label="Xem chi tiết Sapiens Lược Sử Loài Người">
+              <img src="assets/book-09.jpeg" alt="Bìa sách Sapiens" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-09</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Lịch sử nhân loại</span>
+                <h3>Sapiens: Lược Sử Loài Người</h3>
+                <p class="author">Tác giả: Yuval Noah Harari (2011)</p>
+                <p class="shelf">Vị trí: <strong>Kệ LS-01</strong> · 560 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-9">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BK-10 -->
+          <article class="book-card" data-category="skills">
+            <a class="book-thumb" href="#book-10" aria-label="Xem chi tiết Tuổi Trẻ Đáng Giá Bao Nhiêu">
+              <img src="assets/book-10.jpeg" alt="Bìa sách Tuổi Trẻ Đáng Giá Bao Nhiêu" width="480" height="680" loading="lazy" />
+              <span class="badge-code">BK-10</span>
+              <span class="status-badge available">● Còn sách</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="genre-tag">Phát triển bản thân</span>
+                <h3>Tuổi Trẻ Đáng Giá Bao Nhiêu?</h3>
+                <p class="author">Tác giả: Rosie Nguyễn (2016)</p>
+                <p class="shelf">Vị trí: <strong>Kệ KN-03</strong> · 290 trang</p>
+              </div>
+              <div class="card-actions">
+                <a class="btn-detail" href="#book-10">Chi tiết ↗</a>
+                <a class="btn-borrow" href="#add-book">Mượn sách</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CATEGORIES SECTION -->
+    <section id="categories" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="overline">CHUYÊN ĐỀ PHÂN LOẠI</span>
+          <h2>04 Nhóm Thể Loại Nổi Bật</h2>
+          <p>Mỗi phân khu được sắp xếp theo bảng mã phân loại thập phân và mã kệ lưu trữ chuyên biệt.</p>
+        </div>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card" href="#catalog">
+          <div class="cat-icon">📖</div>
+          <h3>Văn học Việt Nam</h3>
+          <p>5 tác phẩm kinh điển phản ánh chiều dài lịch sử văn hóa, hiện thực xã hội và tâm hồn người Việt.</p>
+          <span class="cat-meta">05 ĐẦU SÁCH · KỆ VH-01 ĐẾN VH-05 ↗</span>
+        </a>
+
+        <a class="category-card" href="#catalog">
+          <div class="cat-icon">🔬</div>
+          <h3>Khoa học &amp; Vũ trụ</h3>
+          <p>Những công trình khám phá cấu trúc không-thời gian và nguồn gốc vũ trụ từ các nhà vật lý học vĩ đại.</p>
+          <span class="cat-meta">01 ĐẦU SÁCH · KỆ KH-01 ↗</span>
+        </a>
+
+        <a class="category-card" href="#catalog">
+          <div class="cat-icon">💡</div>
+          <h3>Kỹ năng &amp; Triết lý</h3>
+          <p>Hành trình thấu hiểu bản thân, nghệ thuật ứng xử đắc nhân tâm và tư duy định vị giá trị tuổi trẻ.</p>
+          <span class="cat-meta">03 ĐẦU SÁCH · KỆ KN-01 ĐẾN KN-03 ↗</span>
+        </a>
+
+        <a class="category-card" href="#catalog">
+          <div class="cat-icon">🏛️</div>
+          <h3>Lịch sử &amp; Xã hội</h3>
+          <p>Bức tranh toàn cảnh về tiến trình tiến hóa sinh học và những cuộc cách mạng định hình thế giới hiện đại.</p>
+          <span class="cat-meta">01 ĐẦU SÁCH · KỆ LS-01 ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. ADD BOOK FORM SECTION -->
+    <section id="add-book" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="overline">QUẢN LÝ KHO SÁCH</span>
+          <h2>Đăng ký đầu sách mới vào thư viện</h2>
+          <p>Biểu mẫu dùng HTML5 validation đầy đủ và phương thức GET gửi dữ liệu sang trang thông báo tĩnh.</p>
+        </div>
+      </div>
+
+      <div class="form-split">
+        <aside class="guide-panel">
+          <span class="overline">QUY TRÌNH TIẾP NHẬN</span>
+          <h3>Quy chuẩn lập hồ sơ sách</h3>
+          <ul class="guide-list">
+            <li><strong>Mã định danh:</strong> Gán mã theo định dạng BK-xx khớp với nhãn gáy sách.</li>
+            <li><strong>Ảnh bìa:</strong> Tỷ lệ khuyến nghị 3:4 hoặc 2:3, định dạng JPG/JPEG/PNG rõ nét.</li>
+            <li><strong>Thông tin bắt buộc:</strong> Tên sách, Tác giả, Thể loại, Năm xuất bản, Vị trí kệ.</li>
+            <li><strong>Lưu ý kỹ thuật:</strong> Ứng dụng chạy thuần HTML5 &amp; CSS (không database) nên khi submit, hệ thống chuyển tới trang xác nhận tĩnh và bảo toàn 10 bản ghi hiện hữu.</li>
+          </ul>
+        </aside>
+
+        <form class="book-form" action="form-result.html" method="get">
+          <div class="field">
+            <label for="book-file">Ảnh bìa sách <span>*</span></label>
+            <div class="file-drop">
+              <span class="file-mark" aria-hidden="true">📘</span>
+              <div>
+                <strong>Chọn tệp ảnh bìa từ máy tính</strong>
+                <small>Hỗ trợ JPEG, PNG, WEBP (kiểm tra hợp lệ bằng HTML5 accept)</small>
+              </div>
+              <input id="book-file" name="cover_file" type="file" accept="image/*" required />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="book-title">Tên sách <span>*</span></label>
+              <input id="book-title" name="title" type="text" placeholder="VD: Chiến Binh Cầu Vồng" minlength="2" maxlength="120" required />
+            </div>
+            <div class="field">
+              <label for="book-author">Tác giả <span>*</span></label>
+              <input id="book-author" name="author" type="text" placeholder="VD: Andrea Hirata" minlength="2" maxlength="80" required />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="book-category">Thể loại sách <span>*</span></label>
+              <select id="book-category" name="category" required>
+                <option value="">-- Chọn thể loại --</option>
+                <option value="lit">Văn học Việt Nam</option>
+                <option value="sci">Khoa học &amp; Vũ trụ</option>
+                <option value="skills">Kỹ năng &amp; Triết lý</option>
+                <option value="history">Lịch sử &amp; Xã hội</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="book-shelf">Vị trí kệ sách <span>*</span></label>
+              <input id="book-shelf" name="shelf" type="text" placeholder="VD: Kệ VH-06, Tầng 2" required />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="book-year">Năm xuất bản <span>*</span></label>
+              <input id="book-year" name="pub_year" type="number" min="1800" max="2026" placeholder="VD: 2024" required />
+            </div>
+            <div class="field">
+              <label for="book-pages">Số trang</label>
+              <input id="book-pages" name="pages" type="number" min="1" max="5000" placeholder="VD: 450" />
+            </div>
+          </div>
+
+          <fieldset class="radio-group">
+            <legend>Trạng thái ban đầu</legend>
+            <label><input type="radio" name="status" value="available" checked /> Sẵn sàng cho mượn</label>
+            <label><input type="radio" name="status" value="reading" /> Đang đọc tại chỗ</label>
+            <label><input type="radio" name="status" value="reserved" /> Đặt trước</label>
+          </fieldset>
+
+          <div class="field">
+            <label for="book-summary">Tóm tắt nội dung &amp; thông điệp</label>
+            <textarea id="book-summary" name="summary" rows="3" placeholder="Ghi chú nội dung cốt truyện hoặc chủ đề sách hướng tới..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-outline" type="reset">Làm mới ô nhập</button>
+            <button class="btn btn-primary" type="submit">Lưu hồ sơ sách ↗</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>VietBook</strong> · Hệ thống quản lý thư viện và tủ sách thông minh (WDLab03 — Phần 2).</p>
+      <p>Thực hiện: Trần Nguyễn Minh Khang (MSSV: 24110181) · 10 đầu sách JPEG ngoại tuyến.</p>
+    </div>
+  </footer>
+
+  <!-- 6. MODALS :TARGET FOR 10 BOOKS -->
+  <!-- MODAL 1 -->
+  <section class="modal" id="book-1" aria-label="Chi tiết sách Số Đỏ">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-01.jpeg" alt="Bìa sách Số Đỏ" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-01</span>
+        <h2>Số Đỏ</h2>
+        <p class="modal-desc">Kiệt tác văn học hiện thực trào phúng xuất sắc nhất thế kỷ 20 của văn học Việt Nam, vạch trần xã hội thực dân nửa phong kiến Âu hóa rởm đời qua nhân vật Xuân Tóc Đỏ.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Vũ Trọng Phụng</dd>
+          <dt>Thể loại</dt><dd>Văn học hiện thực</dd>
+          <dt>Năm phát hành</dt><dd>1936</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Văn Học</dd>
+          <dt>Số trang</dt><dd>260 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ VH-01</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-10">← Sách trước</a>
+            <a class="pager-link" href="#book-2">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 2 -->
+  <section class="modal" id="book-2" aria-label="Chi tiết Dế Mèn Phiêu Lưu Ký">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-02.jpeg" alt="Bìa sách Dế Mèn Phiêu Lưu Ký" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-02</span>
+        <h2>Dế Mèn Phiêu Lưu Ký</h2>
+        <p class="modal-desc">Tác phẩm đồng thoại bất hủ của nhà văn Tô Hoài kể về cuộc phiêu lưu đầy thú vị và những bài học làm người sâu sắc của chú Dế Mèn.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Tô Hoài</dd>
+          <dt>Thể loại</dt><dd>Văn học thiếu nhi</dd>
+          <dt>Năm phát hành</dt><dd>1941</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Kim Đồng</dd>
+          <dt>Số trang</dt><dd>180 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ TN-02</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-1">← Sách trước</a>
+            <a class="pager-link" href="#book-3">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 3 -->
+  <section class="modal" id="book-3" aria-label="Chi tiết Nỗi Buồn Chiến Tranh">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-03.jpeg" alt="Bìa sách Nỗi Buồn Chiến Tranh" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-03</span>
+        <h2>Nỗi Buồn Chiến Tranh</h2>
+        <p class="modal-desc">Tiểu thuyết đoạt giải thưởng Hội Nhà văn Việt Nam năm 1991, dịch ra hơn 20 thứ tiếng, khắc họa những mất mát, nỗi đau và ám ảnh hậu chiến tranh.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Bảo Ninh</dd>
+          <dt>Thể loại</dt><dd>Văn học chiến tranh</dd>
+          <dt>Năm phát hành</dt><dd>1991</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Hội Nhà Văn</dd>
+          <dt>Số trang</dt><dd>320 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ VH-03</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge borrowed">○ Đang mượn</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đặt trước</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-2">← Sách trước</a>
+            <a class="pager-link" href="#book-4">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 4 -->
+  <section class="modal" id="book-4" aria-label="Chi tiết Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-04.jpeg" alt="Bìa sách Tôi Thấy Hoa Vàng Trên Cỏ Xanh" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-04</span>
+        <h2>Tôi Thấy Hoa Vàng Trên Cỏ Xanh</h2>
+        <p class="modal-desc">Tác phẩm đưa người đọc về miền quê thơ mộng nghèo khó qua góc nhìn trong veo, hồn nhiên của những đứa trẻ với bao cung bậc cảm xúc đầu đời.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Nguyễn Nhật Ánh</dd>
+          <dt>Thể loại</dt><dd>Tuổi thơ &amp; Quê hương</dd>
+          <dt>Năm phát hành</dt><dd>2010</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Trẻ</dd>
+          <dt>Số trang</dt><dd>380 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ VH-04</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-3">← Sách trước</a>
+            <a class="pager-link" href="#book-5">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 5 -->
+  <section class="modal" id="book-5" aria-label="Chi tiết Đất Rừng Phương Nam">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-05.jpeg" alt="Bìa sách Đất Rừng Phương Nam" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-05</span>
+        <h2>Đất Rừng Phương Nam</h2>
+        <p class="modal-desc">Thiên truyện phiêu lưu hào hùng và sống động về thiên nhiên hoang dã trù phú cùng những con người nghĩa khí, phóng khoáng miền Tây Nam Bộ.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Đoàn Giỏi</dd>
+          <dt>Thể loại</dt><dd>Phiêu lưu &amp; Miền Tây</dd>
+          <dt>Năm phát hành</dt><dd>1957</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Kim Đồng</dd>
+          <dt>Số trang</dt><dd>290 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ VH-05</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-4">← Sách trước</a>
+            <a class="pager-link" href="#book-6">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 6 -->
+  <section class="modal" id="book-6" aria-label="Chi tiết Lược Sử Thời Gian">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-06.jpeg" alt="Bìa sách Lược Sử Thời Gian" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-06</span>
+        <h2>Lược Sử Thời Gian</h2>
+        <p class="modal-desc">Cuốn sách phổ biến khoa học kinh điển giải thích những lý thuyết vật lý hiện đại phức tạp nhất về vụ nổ Big Bang, lỗ đen vũ trụ và bản chất thời gian.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Stephen Hawking</dd>
+          <dt>Thể loại</dt><dd>Khoa học vũ trụ</dd>
+          <dt>Năm phát hành</dt><dd>1988</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Trẻ</dd>
+          <dt>Số trang</dt><dd>310 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ KH-01</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-5">← Sách trước</a>
+            <a class="pager-link" href="#book-7">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 7 -->
+  <section class="modal" id="book-7" aria-label="Chi tiết Nhà Giả Kim">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-07.jpeg" alt="Bìa sách Nhà Giả Kim" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-07</span>
+        <h2>Nhà Giả Kim</h2>
+        <p class="modal-desc">Câu chuyện ngụ ngôn giàu chất thơ của chàng chăn cừu Santiago trên con đường tìm kiếm kho báu và sứ mệnh cuộc đời mình.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Paulo Coelho</dd>
+          <dt>Thể loại</dt><dd>Triết lý cuộc sống</dd>
+          <dt>Năm phát hành</dt><dd>1988</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Hội Nhà Văn</dd>
+          <dt>Số trang</dt><dd>225 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ KN-01</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge borrowed">○ Đang mượn</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đặt trước</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-6">← Sách trước</a>
+            <a class="pager-link" href="#book-8">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 8 -->
+  <section class="modal" id="book-8" aria-label="Chi tiết Đắc Nhân Tâm">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-08.jpeg" alt="Bìa sách Đắc Nhân Tâm" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-08</span>
+        <h2>Đắc Nhân Tâm</h2>
+        <p class="modal-desc">Cuốn sách kinh điển nhất mọi thời đại về nghệ thuật thu phục lòng người, tạo dựng mối quan hệ chân thành và lãnh đạo hiệu quả.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Dale Carnegie</dd>
+          <dt>Thể loại</dt><dd>Nghệ thuật giao tiếp</dd>
+          <dt>Năm phát hành</dt><dd>1936</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Tổng Hợp</dd>
+          <dt>Số trang</dt><dd>320 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ KN-02</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-7">← Sách trước</a>
+            <a class="pager-link" href="#book-9">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 9 -->
+  <section class="modal" id="book-9" aria-label="Chi tiết Sapiens Lược Sử Loài Người">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-09.jpeg" alt="Bìa sách Sapiens" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-09</span>
+        <h2>Sapiens: Lược Sử Loài Người</h2>
+        <p class="modal-desc">Công trình nghiên cứu đột phá tổng kết lịch sử loài người từ thuở vượn người săn bắt hái lượm đến cuộc cách mạng nhận thức, nông nghiệp và khoa học.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Yuval Noah Harari</dd>
+          <dt>Thể loại</dt><dd>Lịch sử nhân loại</dd>
+          <dt>Năm phát hành</dt><dd>2011</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Tri Thức</dd>
+          <dt>Số trang</dt><dd>560 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ LS-01</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-8">← Sách trước</a>
+            <a class="pager-link" href="#book-10">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL 10 -->
+  <section class="modal" id="book-10" aria-label="Chi tiết Tuổi Trẻ Đáng Giá Bao Nhiêu">
+    <a class="modal-shade" href="#catalog" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/book-10.jpeg" alt="Bìa sách Tuổi Trẻ Đáng Giá Bao Nhiêu" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · BK-10</span>
+        <h2>Tuổi Trẻ Đáng Giá Bao Nhiêu?</h2>
+        <p class="modal-desc">Cuốn sách truyền cảm hứng học tập, rèn luyện thói quen tự lập và khám phá đam mê cho hàng triệu bạn trẻ Việt Nam.</p>
+        <dl class="spec-list">
+          <dt>Tác giả</dt><dd>Rosie Nguyễn</dd>
+          <dt>Thể loại</dt><dd>Phát triển bản thân</dd>
+          <dt>Năm phát hành</dt><dd>2016</dd>
+          <dt>Nhà xuất bản</dt><dd>NXB Nhã Nam</dd>
+          <dt>Số trang</dt><dd>290 trang</dd>
+          <dt>Vị trí kệ</dt><dd>Kệ KN-03</dd>
+          <dt>Tình trạng</dt><dd><span class="status-badge available">● Còn sách</span></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="#add-book">Đăng ký mượn</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#book-9">← Sách trước</a>
+            <a class="pager-link" href="#book-1">Sách tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
