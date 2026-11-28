@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PhotoNest — Thư viện ảnh cá nhân" />
+  <title>PhotoNest | Thư viện ảnh</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">◈</span>
+        <span>photo<b>nest</b><small>PHOTO LIBRARY</small></span>
+      </a>
+
+      <p class="nav-label">KHÔNG GIAN CỦA BẠN</p>
+      <nav class="nav-links" aria-label="Điều hướng">
+        <a class="nav-active" href="#gallery"><span>▦</span> Thư viện ảnh</a>
+        <a href="#collections"><span>▤</span> Bộ sưu tập</a>
+        <a href="#add-photo"><span>＋</span> Thêm ảnh</a>
+      </nav>
+
+      <p class="nav-label side-collections">BỘ SƯU TẬP</p>
+      <ul class="side-collections collection-list">
+        <li><a href="#collections"><span class="dot dot-travel"></span>Du lịch <b>04</b></a></li>
+        <li><a href="#collections"><span class="dot dot-nature"></span>Thiên nhiên <b>04</b></a></li>
+        <li><a href="#collections"><span class="dot dot-city"></span>Thành phố <b>02</b></a></li>
+        <li><a href="#collections"><span class="dot dot-life"></span>Đời sống <b>02</b></a></li>
+      </ul>
+
+      <div class="sidebar-end">
+        <span class="mini-star">✦</span>
+        <strong>Những khoảnh khắc đẹp</strong>
+        <p>Giữ cảm hứng luôn trong tầm mắt.</p>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumbs">
+          Không gian của tôi <span>/</span> <b>Thư viện ảnh</b>
+        </div>
+        <div class="profile">
+          <span class="status-dot"></span>
+          Sẵn sàng ngoại tuyến
+          <span class="avatar">PN</span>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="hero" aria-label="Giới thiệu">
+          <div class="hero-copy">
+            <span class="overline">YOUR PERSONAL PHOTO SPACE</span>
+            <h1>Lưu giữ những<br /><em>khoảnh khắc đẹp.</em></h1>
+            <p>Tất cả hình ảnh yêu thích trong một không gian gọn gàng, dễ tìm và dễ xem.</p>
+            <a class="btn btn-primary" href="#add-photo">＋ Thêm ảnh mới</a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img class="hero-shot shot-back" src="assets/blooming-days.svg" alt="" />
+            <img class="hero-shot shot-front" src="assets/coastal-dream.svg" alt="" />
+          </div>
+        </section>
+
+        <section class="summary" aria-label="Tổng quan thư viện">
+          <div class="summary-item">
+            <span class="summary-icon icon-one">▧</span>
+            <div><strong>12</strong><p>Hình ảnh</p></div>
+          </div>
+          <div class="summary-item">
+            <span class="summary-icon icon-two">▤</span>
+            <div><strong>04</strong><p>Chủ đề</p></div>
+          </div>
+          <div class="summary-item">
+            <span class="summary-icon icon-three">◈</span>
+            <div><strong>04</strong><p>Bộ sưu tập</p></div>
+          </div>
+        </section>
+
+        <section id="gallery" class="section">
+          <div class="section-head">
+            <div>
+              <span class="overline">THƯ VIỆN ẢNH</span>
+              <h2>Tất cả hình ảnh <span class="count-badge">12 ảnh</span></h2>
+              <p>Chọn một chủ đề hoặc nhấn vào hình để xem chi tiết.</p>
+            </div>
+            <a class="quiet-action" href="#add-photo">＋ Thêm ảnh</a>
+          </div>
+
+          <div class="filter-wrap">
+            <input class="filter-input" type="radio" name="filter" id="filter-all" checked />
+            <input class="filter-input" type="radio" name="filter" id="filter-nature" />
+            <input class="filter-input" type="radio" name="filter" id="filter-travel" />
+            <input class="filter-input" type="radio" name="filter" id="filter-city" />
+            <input class="filter-input" type="radio" name="filter" id="filter-life" />
+
+            <div class="filter-bar" role="group" aria-label="Lọc theo chủ đề">
+              <label for="filter-all">Tất cả</label>
+              <label for="filter-nature">Thiên nhiên</label>
+              <label for="filter-travel">Du lịch</label>
+              <label for="filter-city">Thành phố</label>
+              <label for="filter-life">Đời sống</label>
+            </div>
+
+            <div class="gallery-grid">
+              <article class="photo-card category-nature">
+                <a class="photo-preview" href="#photo-1" aria-label="Xem ảnh Golden Hour">
+                  <img src="assets/golden-hour.svg" alt="Golden Hour" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Golden Hour</h3><p>Thiên nhiên</p></div>
+                  <a class="download-link" href="assets/golden-hour.svg" download="golden-hour.svg" aria-label="Tải Golden Hour" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-travel">
+                <a class="photo-preview" href="#photo-2" aria-label="Xem ảnh Coastal Dream">
+                  <img src="assets/coastal-dream.svg" alt="Coastal Dream" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Coastal Dream</h3><p>Du lịch</p></div>
+                  <a class="download-link" href="assets/coastal-dream.svg" download="coastal-dream.svg" aria-label="Tải Coastal Dream" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-nature">
+                <a class="photo-preview" href="#photo-3" aria-label="Xem ảnh Blooming Days">
+                  <img src="assets/blooming-days.svg" alt="Blooming Days" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Blooming Days</h3><p>Thiên nhiên</p></div>
+                  <a class="download-link" href="assets/blooming-days.svg" download="blooming-days.svg" aria-label="Tải Blooming Days" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-city">
+                <a class="photo-preview" href="#photo-4" aria-label="Xem ảnh City Lights">
+                  <img src="assets/city-lights.svg" alt="City Lights" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>City Lights</h3><p>Thành phố</p></div>
+                  <a class="download-link" href="assets/city-lights.svg" download="city-lights.svg" aria-label="Tải City Lights" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-nature">
+                <a class="photo-preview" href="#photo-5" aria-label="Xem ảnh Misty Valley">
+                  <img src="assets/misty-valley.svg" alt="Misty Valley" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Misty Valley</h3><p>Thiên nhiên</p></div>
+                  <a class="download-link" href="assets/misty-valley.svg" download="misty-valley.svg" aria-label="Tải Misty Valley" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-travel">
+                <a class="photo-preview" href="#photo-6" aria-label="Xem ảnh Quiet Harbor">
+                  <img src="assets/quiet-harbor.svg" alt="Quiet Harbor" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Quiet Harbor</h3><p>Du lịch</p></div>
+                  <a class="download-link" href="assets/quiet-harbor.svg" download="quiet-harbor.svg" aria-label="Tải Quiet Harbor" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-city">
+                <a class="photo-preview" href="#photo-7" aria-label="Xem ảnh Neon Avenue">
+                  <img src="assets/neon-avenue.svg" alt="Neon Avenue" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Neon Avenue</h3><p>Thành phố</p></div>
+                  <a class="download-link" href="assets/neon-avenue.svg" download="neon-avenue.svg" aria-label="Tải Neon Avenue" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-life">
+                <a class="photo-preview" href="#photo-8" aria-label="Xem ảnh Morning Coffee">
+                  <img src="assets/morning-coffee.svg" alt="Morning Coffee" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Morning Coffee</h3><p>Đời sống</p></div>
+                  <a class="download-link" href="assets/morning-coffee.svg" download="morning-coffee.svg" aria-label="Tải Morning Coffee" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-travel">
+                <a class="photo-preview" href="#photo-9" aria-label="Xem ảnh Alpine Ridge">
+                  <img src="assets/alpine-ridge.svg" alt="Alpine Ridge" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Alpine Ridge</h3><p>Du lịch</p></div>
+                  <a class="download-link" href="assets/alpine-ridge.svg" download="alpine-ridge.svg" aria-label="Tải Alpine Ridge" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-travel">
+                <a class="photo-preview" href="#photo-10" aria-label="Xem ảnh Island Breeze">
+                  <img src="assets/island-breeze.svg" alt="Island Breeze" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Island Breeze</h3><p>Du lịch</p></div>
+                  <a class="download-link" href="assets/island-breeze.svg" download="island-breeze.svg" aria-label="Tải Island Breeze" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-life">
+                <a class="photo-preview" href="#photo-11" aria-label="Xem ảnh Sunlit Desk">
+                  <img src="assets/sunlit-desk.svg" alt="Sunlit Desk" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Sunlit Desk</h3><p>Đời sống</p></div>
+                  <a class="download-link" href="assets/sunlit-desk.svg" download="sunlit-desk.svg" aria-label="Tải Sunlit Desk" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+              <article class="photo-card category-nature">
+                <a class="photo-preview" href="#photo-12" aria-label="Xem ảnh Forest Trail">
+                  <img src="assets/forest-trail.svg" alt="Forest Trail" width="800" height="600" loading="lazy" />
+                  <span class="view-indicator">↗</span>
+                </a>
+                <div class="photo-caption">
+                  <div><h3>Forest Trail</h3><p>Thiên nhiên</p></div>
+                  <a class="download-link" href="assets/forest-trail.svg" download="forest-trail.svg" aria-label="Tải Forest Trail" title="Tải ảnh">↓</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="collections" class="section">
+          <div class="section-head">
+            <div>
+              <span class="overline">BỘ SƯU TẬP</span>
+              <h2>Nhóm chủ đề</h2>
+              <p>Phân loại nhanh theo cảm hứng hình ảnh.</p>
+            </div>
+          </div>
+          <div class="collection-grid">
+            <a class="collection-tile tile-travel" href="#gallery"><span>04 HÌNH ẢNH</span><h3>Du lịch</h3><p>Những chuyến đi đáng nhớ</p><b>↗</b></a>
+            <a class="collection-tile tile-nature" href="#gallery"><span>04 HÌNH ẢNH</span><h3>Thiên nhiên</h3><p>Sắc màu núi rừng và hoa lá</p><b>↗</b></a>
+            <a class="collection-tile tile-city" href="#gallery"><span>02 HÌNH ẢNH</span><h3>Thành phố</h3><p>Ánh đèn và nhịp sống đô thị</p><b>↗</b></a>
+            <a class="collection-tile tile-life" href="#gallery"><span>02 HÌNH ẢNH</span><h3>Đời sống</h3><p>Khoảnh khắc gần gũi mỗi ngày</p><b>↗</b></a>
+          </div>
+        </section>
+
+        <section id="add-photo" class="section">
+          <div class="section-head">
+            <div>
+              <span class="overline">THÊM ẢNH</span>
+              <h2>Thông tin hình ảnh</h2>
+              <p>Điền thông tin hình ảnh để gửi xác nhận tĩnh (không lưu vào thư viện).</p>
+            </div>
+          </div>
+
+          <div class="form-layout">
+            <form class="photo-form" action="form-result.html" method="get">
+              <div class="field">
+                <label for="photo-file">Chọn hình ảnh <span>*</span></label>
+                <div class="file-box">
+                  <span class="file-symbol">↥</span>
+                  <div><strong>Chọn ảnh từ thiết bị</strong><small>PNG, JPG, WEBP hoặc SVG</small></div>
+                  <input id="photo-file" name="photo" type="file" accept="image/*" required />
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="photo-title">Tên hình ảnh <span>*</span></label>
+                  <input id="photo-title" name="title" type="text" placeholder="VD: Sunset Over Bay" required minlength="2" maxlength="80" />
+                </div>
+                <div class="field">
+                  <label for="photo-author">Tác giả <span>*</span></label>
+                  <input id="photo-author" name="author" type="text" placeholder="Tên người chụp" required minlength="2" maxlength="60" />
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="photo-category">Chủ đề <span>*</span></label>
+                  <select id="photo-category" name="category" required>
+                    <option value="">Chọn chủ đề</option>
+                    <option value="nature">Thiên nhiên</option>
+                    <option value="travel">Du lịch</option>
+                    <option value="city">Thành phố</option>
+                    <option value="life">Đời sống</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="photo-date">Ngày chụp</label>
+                  <input id="photo-date" name="date" type="date" />
+                </div>
+              </div>
+              <fieldset class="privacy-field">
+                <legend>Chế độ hiển thị</legend>
+                <label><input type="radio" name="visibility" value="private" checked /> Cá nhân</label>
+                <label><input type="radio" name="visibility" value="public" /> Công khai</label>
+              </fieldset>
+              <div class="field">
+                <label for="photo-note">Mô tả</label>
+                <textarea id="photo-note" name="note" rows="3" placeholder="Ghi chú ngắn về bức ảnh..."></textarea>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-secondary" type="reset">Làm mới</button>
+                <button class="btn btn-primary" type="submit">Gửi thông tin ↗</button>
+              </div>
+            </form>
+            <aside class="form-note-card">
+              <img src="assets/coastal-dream.svg" alt="Minh họa kỷ niệm" />
+              <h3>Lưu lại một kỷ niệm mới</h3>
+              <p>Mỗi bức ảnh đều lưu giữ một câu chuyện riêng. Biểu mẫu này kiểm tra dữ liệu đầu vào bằng HTML5 và chuyển sang trang xác nhận tĩnh.</p>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <section class="modal" id="photo-1" aria-label="Chi tiết Golden Hour">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/golden-hour.svg" alt="Golden Hour" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Golden Hour</h2><p>Thiên nhiên · SVG</p></div>
+        <a class="btn btn-primary" href="assets/golden-hour.svg" download="golden-hour.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-2" aria-label="Chi tiết Coastal Dream">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/coastal-dream.svg" alt="Coastal Dream" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Coastal Dream</h2><p>Du lịch · SVG</p></div>
+        <a class="btn btn-primary" href="assets/coastal-dream.svg" download="coastal-dream.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-3" aria-label="Chi tiết Blooming Days">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/blooming-days.svg" alt="Blooming Days" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Blooming Days</h2><p>Thiên nhiên · SVG</p></div>
+        <a class="btn btn-primary" href="assets/blooming-days.svg" download="blooming-days.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-4" aria-label="Chi tiết City Lights">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/city-lights.svg" alt="City Lights" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>City Lights</h2><p>Thành phố · SVG</p></div>
+        <a class="btn btn-primary" href="assets/city-lights.svg" download="city-lights.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-5" aria-label="Chi tiết Misty Valley">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/misty-valley.svg" alt="Misty Valley" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Misty Valley</h2><p>Thiên nhiên · SVG</p></div>
+        <a class="btn btn-primary" href="assets/misty-valley.svg" download="misty-valley.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-6" aria-label="Chi tiết Quiet Harbor">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/quiet-harbor.svg" alt="Quiet Harbor" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Quiet Harbor</h2><p>Du lịch · SVG</p></div>
+        <a class="btn btn-primary" href="assets/quiet-harbor.svg" download="quiet-harbor.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-7" aria-label="Chi tiết Neon Avenue">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/neon-avenue.svg" alt="Neon Avenue" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Neon Avenue</h2><p>Thành phố · SVG</p></div>
+        <a class="btn btn-primary" href="assets/neon-avenue.svg" download="neon-avenue.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-8" aria-label="Chi tiết Morning Coffee">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/morning-coffee.svg" alt="Morning Coffee" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Morning Coffee</h2><p>Đời sống · SVG</p></div>
+        <a class="btn btn-primary" href="assets/morning-coffee.svg" download="morning-coffee.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-9" aria-label="Chi tiết Alpine Ridge">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/alpine-ridge.svg" alt="Alpine Ridge" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Alpine Ridge</h2><p>Du lịch · SVG</p></div>
+        <a class="btn btn-primary" href="assets/alpine-ridge.svg" download="alpine-ridge.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-10" aria-label="Chi tiết Island Breeze">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/island-breeze.svg" alt="Island Breeze" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Island Breeze</h2><p>Du lịch · SVG</p></div>
+        <a class="btn btn-primary" href="assets/island-breeze.svg" download="island-breeze.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-11" aria-label="Chi tiết Sunlit Desk">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/sunlit-desk.svg" alt="Sunlit Desk" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Sunlit Desk</h2><p>Đời sống · SVG</p></div>
+        <a class="btn btn-primary" href="assets/sunlit-desk.svg" download="sunlit-desk.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-12" aria-label="Chi tiết Forest Trail">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <img src="assets/forest-trail.svg" alt="Forest Trail" />
+      <div class="modal-meta">
+        <div><span class="overline">CHI TIẾT ẢNH</span><h2>Forest Trail</h2><p>Thiên nhiên · SVG</p></div>
+        <a class="btn btn-primary" href="assets/forest-trail.svg" download="forest-trail.svg">↓ Tải ảnh</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
