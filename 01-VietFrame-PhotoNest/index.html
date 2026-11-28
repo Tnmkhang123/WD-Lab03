@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VietFrame — Thư viện ảnh kiến trúc và phong cảnh Việt Nam hoạt động ngoại tuyến bằng HTML5 và CSS." />
+  <title>VietFrame | Thư viện Ảnh Kiến trúc &amp; Phong cảnh Việt Nam</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span class="brand-text">
+          <strong>VietFrame</strong>
+          <small>ARCHIVAL PHOTO LIBRARY</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="Điều hướng chính">
+        <a class="nav-item active" href="#overview">Tổng quan</a>
+        <a class="nav-item" href="#gallery">Thư viện (10)</a>
+        <a class="nav-item" href="#collections">Bộ sưu tập</a>
+        <a class="nav-item" href="#add-photo">Đóng góp ảnh</a>
+      </nav>
+
+      <div class="header-meta">
+        <span class="offline-pill"><span class="status-dot" aria-hidden="true"></span>Ngoại tuyến</span>
+        <a class="btn btn-primary btn-sm" href="#add-photo">＋ Gửi ảnh</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section id="overview" class="hero-editorial" aria-label="Giới thiệu VietFrame">
+      <div class="hero-copy">
+        <span class="overline">BỘ SƯU TẬP LƯU TRỮ · PHIÊN BẢN CÁ NHÂN HÓA TỪ PHOTONEST</span>
+        <h1>Kiến trúc &amp; cảnh sắc <em>Việt Nam</em> qua khung hình tối giản.</h1>
+        <p>Không gian lưu trữ và đối chiếu 10 khung hình di sản, đô thị, biển đảo và cao nguyên dành cho người yêu nhiếp ảnh kiến trúc. Toàn bộ dữ liệu và tài nguyên SVG chạy cục bộ không cần Internet.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">▦ Khám phá 10 tác phẩm</a>
+          <a class="btn btn-outline" href="#collections">Xem 04 bộ sưu tập ↗</a>
+        </div>
+      </div>
+
+      <figure class="hero-feature">
+        <img src="assets/hoi-an-lanterns.jpeg" alt="Phố Đèn Lồng Hội An — Tác phẩm tiêu điểm" width="800" height="600" />
+        <figcaption class="hero-tag">
+          <span>TIÊU ĐIỂM · VF-01</span>
+          <strong>Phố Đèn Lồng Hội An</strong>
+          <small>Quảng Nam · Di sản &amp; Phố cổ</small>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="kpi-strip" aria-label="Thống kê kho ảnh">
+      <div class="kpi-card">
+        <span class="kpi-code">01</span>
+        <div><strong>10</strong><p>Tác phẩm lưu trữ</p></div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-code">02</span>
+        <div><strong>04</strong><p>Vùng chủ đề chính</p></div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-code">03</span>
+        <div><strong>04</strong><p>Bộ sưu tập chuyên đề</p></div>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-code">04</span>
+        <div><strong>SVG</strong><p>Định dạng cục bộ 100%</p></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="overline">DANH MỤC TÁC PHẨM</span>
+          <h2>Thư viện khung hình <span class="count-pill">10 ảnh</span></h2>
+          <p>Lọc nhanh theo nhóm vùng chủ đề bằng bộ lọc CSS thuần hoặc nhấn vào từng khung hình để mở cửa sổ thông số chi tiết.</p>
+        </div>
+        <a class="text-link" href="#add-photo">＋ Đóng góp khung hình mới</a>
+      </div>
+
+      <div class="filter-wrap">
+        <input class="filter-input" type="radio" name="region-filter" id="reg-all" checked />
+        <input class="filter-input" type="radio" name="region-filter" id="reg-heritage" />
+        <input class="filter-input" type="radio" name="region-filter" id="reg-urban" />
+        <input class="filter-input" type="radio" name="region-filter" id="reg-coastal" />
+        <input class="filter-input" type="radio" name="region-filter" id="reg-highland" />
+
+        <div class="filter-tabs" role="group" aria-label="Lọc theo vùng chủ đề">
+          <label for="reg-all">Tất cả <span>10</span></label>
+          <label for="reg-heritage">Di sản &amp; Phố cổ <span>03</span></label>
+          <label for="reg-urban">Kiến trúc Đô thị <span>03</span></label>
+          <label for="reg-coastal">Biển &amp; Đảo <span>02</span></label>
+          <label for="reg-highland">Cao nguyên &amp; Núi <span>02</span></label>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="photo-card" data-region="heritage">
+            <a class="photo-thumb" href="#photo-1" aria-label="Xem chi tiết Phố Đèn Lồng Hội An">
+              <img src="assets/hoi-an-lanterns.jpeg" alt="Phố Đèn Lồng Hội An với dãy nhà mái ngói vàng và đèn lồng" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-01</span>
+              <span class="badge-region">Di sản &amp; Phố cổ</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Phố Đèn Lồng Hội An</h3>
+                <p>Quảng Nam · 2025</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-1">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/hoi-an-lanterns.jpeg" download="hoi-an-lanterns.jpeg" aria-label="Tải ảnh Phố Đèn Lồng Hội An" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="heritage">
+            <a class="photo-thumb" href="#photo-2" aria-label="Xem chi tiết Ngọ Môn Kinh Thành Huế">
+              <img src="assets/hue-imperial.jpeg" alt="Ngọ Môn Kinh Thành Huế soi bóng mặt nước" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-02</span>
+              <span class="badge-region">Di sản &amp; Phố cổ</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Ngọ Môn Kinh Thành Huế</h3>
+                <p>Thừa Thiên Huế · 2025</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-2">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/hue-imperial.jpeg" download="hue-imperial.jpeg" aria-label="Tải ảnh Ngọ Môn Kinh Thành Huế" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="heritage">
+            <a class="photo-thumb" href="#photo-3" aria-label="Xem chi tiết Mái Ngói Phố Cổ Hà Nội">
+              <img src="assets/hanoi-oldquarter.jpeg" alt="Mặt đứng dãy nhà mái ngói và cửa chớp xanh Phố Cổ Hà Nội" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-03</span>
+              <span class="badge-region">Di sản &amp; Phố cổ</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Mái Ngói Phố Cổ Hà Nội</h3>
+                <p>Hà Nội · 2026</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-3">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/hanoi-oldquarter.jpeg" download="hanoi-oldquarter.jpeg" aria-label="Tải ảnh Mái Ngói Phố Cổ Hà Nội" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="urban">
+            <a class="photo-thumb" href="#photo-4" aria-label="Xem chi tiết Đường Chân Trời Sông Sài Gòn">
+              <img src="assets/saigon-skyline.jpeg" alt="Đường chân trời cao ốc ven sông Sài Gòn lúc chạng vạng" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-04</span>
+              <span class="badge-region">Kiến trúc Đô thị</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Đường Chân Trời Sông Sài Gòn</h3>
+                <p>TP. Hồ Chí Minh · 2026</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-4">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/saigon-skyline.jpeg" download="saigon-skyline.jpeg" aria-label="Tải ảnh Đường Chân Trời Sông Sài Gòn" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="urban">
+            <a class="photo-thumb" href="#photo-5" aria-label="Xem chi tiết Cầu Vàng Bà Nà">
+              <img src="assets/danang-bridge.jpeg" alt="Cầu Vàng uốn cong giữa núi rừng Bà Nà Đà Nẵng" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-05</span>
+              <span class="badge-region">Kiến trúc Đô thị</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Cầu Vàng Bà Nà</h3>
+                <p>Đà Nẵng · 2025</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-5">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/danang-bridge.jpeg" download="danang-bridge.jpeg" aria-label="Tải ảnh Cầu Vàng Bà Nà" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="urban">
+            <a class="photo-thumb" href="#photo-6" aria-label="Xem chi tiết Nhà Thờ Đức Bà Sài Gòn">
+              <img src="assets/saigon-notredame.jpeg" alt="Hai tháp chuông gạch đỏ Nhà Thờ Đức Bà Sài Gòn" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-06</span>
+              <span class="badge-region">Kiến trúc Đô thị</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Nhà Thờ Đức Bà Sài Gòn</h3>
+                <p>TP. Hồ Chí Minh · 2025</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-6">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/saigon-notredame.jpeg" download="saigon-notredame.jpeg" aria-label="Tải ảnh Nhà Thờ Đức Bà Sài Gòn" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="coastal">
+            <a class="photo-thumb" href="#photo-7" aria-label="Xem chi tiết Vịnh Hạ Long Sương Sớm">
+              <img src="assets/halong-bay.jpeg" alt="Các đảo đá vôi và thuyền buồm trên Vịnh Hạ Long" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-07</span>
+              <span class="badge-region">Biển &amp; Đảo</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Vịnh Hạ Long Sương Sớm</h3>
+                <p>Quảng Ninh · 2026</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-7">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/halong-bay.jpeg" download="halong-bay.jpeg" aria-label="Tải ảnh Vịnh Hạ Long Sương Sớm" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="coastal">
+            <a class="photo-thumb" href="#photo-8" aria-label="Xem chi tiết Hoàng Hôn Bãi Trường">
+              <img src="assets/phuquoc-sunset.jpeg" alt="Mặt trời lặn cam vàng trên biển Phú Quốc" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-08</span>
+              <span class="badge-region">Biển &amp; Đảo</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Hoàng Hôn Bãi Trường</h3>
+                <p>Phú Quốc, Kiên Giang · 2025</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-8">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/phuquoc-sunset.jpeg" download="phuquoc-sunset.jpeg" aria-label="Tải ảnh Hoàng Hôn Bãi Trường" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="highland">
+            <a class="photo-thumb" href="#photo-9" aria-label="Xem chi tiết Ruộng Bậc Thang Mù Cang Chải">
+              <img src="assets/mucangchai-terraces.jpeg" alt="Những lớp ruộng bậc thang mùa lúa chín ở Mù Cang Chải" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-09</span>
+              <span class="badge-region">Cao nguyên &amp; Núi</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Ruộng Bậc Thang Mù Cang Chải</h3>
+                <p>Yên Bái · 2025</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-9">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/mucangchai-terraces.jpeg" download="mucangchai-terraces.jpeg" aria-label="Tải ảnh Ruộng Bậc Thang Mù Cang Chải" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+          <article class="photo-card" data-region="highland">
+            <a class="photo-thumb" href="#photo-10" aria-label="Xem chi tiết Đồi Thông Sương Mù Đà Lạt">
+              <img src="assets/dalat-pinehills.jpeg" alt="Rừng thông và sườn đồi sương sớm tại Đà Lạt" width="800" height="600" loading="lazy" />
+              <span class="badge-code">VF-10</span>
+              <span class="badge-region">Cao nguyên &amp; Núi</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <h3>Đồi Thông Sương Mù Đà Lạt</h3>
+                <p>Lâm Đồng · 2026</p>
+              </div>
+              <div class="card-actions">
+                <a class="detail-btn" href="#photo-10">Chi tiết ↗</a>
+                <a class="dl-btn" href="assets/dalat-pinehills.jpeg" download="dalat-pinehills.jpeg" aria-label="Tải ảnh Đồi Thông Sương Mù Đà Lạt" title="Tải file JPEG">↓</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="overline">BIÊN TẬP CHUYÊN ĐỀ</span>
+          <h2>04 Bộ sưu tập vùng miền</h2>
+          <p>Mỗi bộ sưu tập gom nhóm tác phẩm theo đặc trưng không gian và ngôn ngữ tạo hình.</p>
+        </div>
+      </div>
+
+      <div class="collection-grid">
+        <a class="collection-card" href="#gallery">
+          <img src="assets/hoi-an-lanterns.jpeg" alt="Ảnh đại diện bộ sưu tập Di sản và Phố cổ" width="800" height="600" />
+          <div>
+            <span class="col-count">03 TÁC PHẨM</span>
+            <h3>Di sản &amp; Phố cổ</h3>
+            <p>Mái ngói rêu phong, tường vàng và tỷ lệ kiến trúc truyền thống tại Hội An, Huế và Hà Nội.</p>
+            <span class="col-go">Xem trong thư viện ↗</span>
+          </div>
+        </a>
+
+        <a class="collection-card" href="#gallery">
+          <img src="assets/saigon-skyline.jpeg" alt="Ảnh đại diện bộ sưu tập Kiến trúc Đô thị" width="800" height="600" />
+          <div>
+            <span class="col-count">03 TÁC PHẨM</span>
+            <h3>Kiến trúc Đô thị</h3>
+            <p>Sự giao thoa giữa công trình biểu tượng lịch sử và đường chân trời hiện đại tại TP.HCM và Đà Nẵng.</p>
+            <span class="col-go">Xem trong thư viện ↗</span>
+          </div>
+        </a>
+
+        <a class="collection-card" href="#gallery">
+          <img src="assets/halong-bay.jpeg" alt="Ảnh đại diện bộ sưu tập Biển và Đảo" width="800" height="600" />
+          <div>
+            <span class="col-count">02 TÁC PHẨM</span>
+            <h3>Biển &amp; Đảo</h3>
+            <p>Nhịp điệu mặt nước, đảo đá vôi vịnh Bắc Bộ và ánh hoàng hôn miền biển đảo phương Nam.</p>
+            <span class="col-go">Xem trong thư viện ↗</span>
+          </div>
+        </a>
+
+        <a class="collection-card" href="#gallery">
+          <img src="assets/mucangchai-terraces.jpeg" alt="Ảnh đại diện bộ sưu tập Cao nguyên và Núi" width="800" height="600" />
+          <div>
+            <span class="col-count">02 TÁC PHẨM</span>
+            <h3>Cao nguyên &amp; Núi</h3>
+            <p>Các lớp địa hình ruộng bậc thang Tây Bắc và những đồi thông sương sớm vùng cao nguyên Lâm Viên.</p>
+            <span class="col-go">Xem trong thư viện ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="add-photo" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="overline">BIỂU MẪU ĐÓNG GÓP</span>
+          <h2>Gửi thông tin tác phẩm mới</h2>
+          <p>Biểu mẫu dùng HTML5 validation và phương thức GET chuyển sang trang xác nhận tĩnh (không lưu vào thư viện).</p>
+        </div>
+      </div>
+
+      <div class="form-split">
+        <aside class="guide-panel">
+          <span class="overline">QUY CHUẨN LƯU TRỮ</span>
+          <h3>Gợi ý chuẩn bị hồ sơ ảnh</h3>
+          <ul class="guide-list">
+            <li><strong>Định dạng khuyến nghị:</strong> SVG, PNG, JPG hoặc WEBP tỉ lệ ngang 4:3.</li>
+            <li><strong>Thông tin bắt buộc:</strong> Tên tác phẩm, địa điểm chụp, tác giả, nhóm vùng chủ đề và tệp ảnh.</li>
+            <li><strong>Lưu ý kỹ thuật:</strong> Ứng dụng chỉ dùng HTML5 &amp; CSS thuần nên khi nhấn gửi, trình duyệt chuyển tới trang xác nhận tĩnh và giữ nguyên 10 ảnh ban đầu.</li>
+          </ul>
+          <figure class="guide-thumb">
+            <img src="assets/hue-imperial.jpeg" alt="Khung hình mẫu tỷ lệ 4:3" width="800" height="600" />
+            <figcaption>Mẫu khung hình lưu trữ tiêu chuẩn 800 × 600 (tỷ lệ 4:3).</figcaption>
+          </figure>
+        </aside>
+
+        <form class="contribute-form" action="form-result.html" method="get">
+          <div class="field">
+            <label for="vf-file">Tệp hình ảnh <span>*</span></label>
+            <div class="file-drop">
+              <span class="file-mark" aria-hidden="true">↥</span>
+              <div>
+                <strong>Chọn tệp ảnh từ thiết bị</strong>
+                <small>Hỗ trợ SVG, PNG, JPG, WEBP (chỉ kiểm tra trên trình duyệt)</small>
+              </div>
+              <input id="vf-file" name="photo_file" type="file" accept="image/*" required />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="vf-title">Tên tác phẩm <span>*</span></label>
+              <input id="vf-title" name="title" type="text" placeholder="VD: Chợ Nổi Cái Răng" minlength="3" maxlength="90" required />
+            </div>
+            <div class="field">
+              <label for="vf-location">Địa điểm chụp <span>*</span></label>
+              <input id="vf-location" name="location" type="text" placeholder="VD: Cần Thơ" minlength="2" maxlength="60" required />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="vf-author">Tác giả / Người chụp <span>*</span></label>
+              <input id="vf-author" name="author" type="text" placeholder="VD: Trần Nguyễn Minh Khang" minlength="2" maxlength="60" required />
+            </div>
+            <div class="field">
+              <label for="vf-region">Vùng chủ đề <span>*</span></label>
+              <select id="vf-region" name="region" required>
+                <option value="">-- Chọn vùng chủ đề --</option>
+                <option value="heritage">Di sản &amp; Phố cổ</option>
+                <option value="urban">Kiến trúc Đô thị</option>
+                <option value="coastal">Biển &amp; Đảo</option>
+                <option value="highland">Cao nguyên &amp; Núi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="vf-date">Ngày chụp</label>
+              <input id="vf-date" name="shot_date" type="date" />
+            </div>
+            <div class="field">
+              <label for="vf-angle">Góc máy / Bố cục</label>
+              <input id="vf-angle" name="angle" type="text" placeholder="VD: Góc rộng, Chính diện" maxlength="60" />
+            </div>
+          </div>
+
+          <fieldset class="radio-group">
+            <legend>Chế độ hiển thị</legend>
+            <label><input type="radio" name="visibility" value="archive" checked /> Lưu trữ cá nhân</label>
+            <label><input type="radio" name="visibility" value="showcase" /> Trưng bày công khai</label>
+          </fieldset>
+
+          <div class="field">
+            <label for="vf-desc">Ghi chú bố cục &amp; bối cảnh</label>
+            <textarea id="vf-desc" name="description" rows="3" placeholder="Mô tả ánh sáng, không gian kiến trúc hoặc câu chuyện khung hình..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-outline" type="reset">Làm mới</button>
+            <button class="btn btn-primary" type="submit">Gửi thông tin ↗</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>VietFrame</strong> · Cá nhân hóa từ mẫu PhotoNest (WDLab03 — HTML5 &amp; CSS Only).</p>
+      <p>Thực hiện: Trần Nguyễn Minh Khang (24110181) · 10 tác phẩm SVG ngoại tuyến.</p>
+    </div>
+  </footer>
+
+  <!-- Cửa sổ chi tiết 2 cột sử dụng #fragment và CSS :target + điều hướng trước/sau không cần JS -->
+  <section class="modal" id="photo-1" aria-label="Chi tiết Phố Đèn Lồng Hội An">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/hoi-an-lanterns.jpeg" alt="Phố Đèn Lồng Hội An" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-01</span>
+        <h2>Phố Đèn Lồng Hội An</h2>
+        <p class="modal-desc">Dãy nhà phố cổ tường vàng, mái ngói nâu trầm và hàng đèn lồng đỏ cam tạo nhịp điệu ấm áp đặc trưng của thương cảng cổ miền Trung.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Quảng Nam</dd>
+          <dt>Vùng chủ đề</dt><dd>Di sản &amp; Phố cổ</dd>
+          <dt>Thời điểm</dt><dd>2025</dd>
+          <dt>Góc chụp</dt><dd>Chính diện phố cổ</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/hoi-an-lanterns.jpeg" download="hoi-an-lanterns.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-10">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-2">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-2" aria-label="Chi tiết Ngọ Môn Kinh Thành Huế">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/hue-imperial.jpeg" alt="Ngọ Môn Kinh Thành Huế" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-02</span>
+        <h2>Ngọ Môn Kinh Thành Huế</h2>
+        <p class="modal-desc">Bố cục đối xứng trang nghiêm của Ngọ Môn cùng lầu Ngũ Phụng hai tầng mái hoàng lưu ly phản chiếu trên mặt nước hồ.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Thừa Thiên Huế</dd>
+          <dt>Vùng chủ đề</dt><dd>Di sản &amp; Phố cổ</dd>
+          <dt>Thời điểm</dt><dd>2025</dd>
+          <dt>Góc chụp</dt><dd>Đối xứng toàn cảnh</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/hue-imperial.jpeg" download="hue-imperial.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-2">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-4">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-3" aria-label="Chi tiết Mái Ngói Phố Cổ Hà Nội">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/hanoi-oldquarter.jpeg" alt="Mái Ngói Phố Cổ Hà Nội" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-03</span>
+        <h2>Mái Ngói Phố Cổ Hà Nội</h2>
+        <p class="modal-desc">Mặt đứng liên hoàn của các căn nhà ống mái ngói dốc và hệ cửa chớp xanh đặc trưng của khu phố cổ 36 phố phường.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Hà Nội</dd>
+          <dt>Vùng chủ đề</dt><dd>Di sản &amp; Phố cổ</dd>
+          <dt>Thời điểm</dt><dd>2026</dd>
+          <dt>Góc chụp</dt><dd>Mặt đứng kiến trúc</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/hanoi-oldquarter.jpeg" download="hanoi-oldquarter.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-3">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-5">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-4" aria-label="Chi tiết Đường Chân Trời Sông Sài Gòn">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/saigon-skyline.jpeg" alt="Đường Chân Trời Sông Sài Gòn" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-04</span>
+        <h2>Đường Chân Trời Sông Sài Gòn</h2>
+        <p class="modal-desc">Đường nét kiến trúc cao tầng lên đèn lúc hoàng hôn soi bóng xuống dòng sông Sài Gòn tạo tương phản mạnh giữa sắc chàm và ánh vàng.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>TP. Hồ Chí Minh</dd>
+          <dt>Vùng chủ đề</dt><dd>Kiến trúc Đô thị</dd>
+          <dt>Thời điểm</dt><dd>2026</dd>
+          <dt>Góc chụp</dt><dd>Hoàng hôn toàn cảnh</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/saigon-skyline.jpeg" download="saigon-skyline.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-4">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-6">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-5" aria-label="Chi tiết Cầu Vàng Bà Nà">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/danang-bridge.jpeg" alt="Cầu Vàng Bà Nà" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-05</span>
+        <h2>Cầu Vàng Bà Nà</h2>
+        <p class="modal-desc">Nhịp cầu đi bộ uốn cong ánh vàng nổi bật trên nền xanh thẫm của núi rừng Bà Nà trong buổi sớm quang mây.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Đà Nẵng</dd>
+          <dt>Vùng chủ đề</dt><dd>Kiến trúc Đô thị</dd>
+          <dt>Thời điểm</dt><dd>2025</dd>
+          <dt>Góc chụp</dt><dd>Đường cong nhịp cầu</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/danang-bridge.jpeg" download="danang-bridge.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-5">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-7">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-6" aria-label="Chi tiết Nhà Thờ Đức Bà Sài Gòn">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/saigon-notredame.jpeg" alt="Nhà Thờ Đức Bà Sài Gòn" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-06</span>
+        <h2>Nhà Thờ Đức Bà Sài Gòn</h2>
+        <p class="modal-desc">Cặp tháp chuông vươn cao cùng mảng tường gạch đỏ và cửa sổ hoa hồng tạo dấu ấn kiến trúc cổ điển giữa trung tâm thành phố.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>TP. Hồ Chí Minh</dd>
+          <dt>Vùng chủ đề</dt><dd>Kiến trúc Đô thị</dd>
+          <dt>Thời điểm</dt><dd>2025</dd>
+          <dt>Góc chụp</dt><dd>Trung cảnh trục đứng</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/saigon-notredame.jpeg" download="saigon-notredame.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-5">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-7">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-7" aria-label="Chi tiết Vịnh Hạ Long Sương Sớm">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/halong-bay.jpeg" alt="Vịnh Hạ Long Sương Sớm" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-07</span>
+        <h2>Vịnh Hạ Long Sương Sớm</h2>
+        <p class="modal-desc">Những khối núi đá vôi trùng điệp và cánh buồm nâu lướt nhẹ trên mặt vịnh xanh ngọc trong ánh nắng đầu ngày.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Quảng Ninh</dd>
+          <dt>Vùng chủ đề</dt><dd>Biển &amp; Đảo</dd>
+          <dt>Thời điểm</dt><dd>2026</dd>
+          <dt>Góc chụp</dt><dd>Góc rộng mặt nước</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/halong-bay.jpeg" download="halong-bay.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-6">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-8">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-8" aria-label="Chi tiết Hoàng Hôn Bãi Trường">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/phuquoc-sunset.jpeg" alt="Hoàng Hôn Bãi Trường" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-08</span>
+        <h2>Hoàng Hôn Bãi Trường</h2>
+        <p class="modal-desc">Khoảnh khắc mặt trời chạm đường chân trời phía tây đảo Phú Quốc, trải dài dải phản chiếu ánh vàng trên sóng biển trầm.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Phú Quốc, Kiên Giang</dd>
+          <dt>Vùng chủ đề</dt><dd>Biển &amp; Đảo</dd>
+          <dt>Thời điểm</dt><dd>2025</dd>
+          <dt>Góc chụp</dt><dd>Đường chân trời biển</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/phuquoc-sunset.jpeg" download="phuquoc-sunset.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-7">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-9">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-9" aria-label="Chi tiết Ruộng Bậc Thang Mù Cang Chải">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/mucangchai-terraces.jpeg" alt="Ruộng Bậc Thang Mù Cang Chải" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-09</span>
+        <h2>Ruộng Bậc Thang Mù Cang Chải</h2>
+        <p class="modal-desc">Các đường đồng mức uốn lượn mềm mại chuyển sắc từ xanh non sang vàng óng của mùa gặt vùng cao Tây Bắc.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Yên Bái</dd>
+          <dt>Vùng chủ đề</dt><dd>Cao nguyên &amp; Núi</dd>
+          <dt>Thời điểm</dt><dd>2025</dd>
+          <dt>Góc chụp</dt><dd>Toàn cảnh trên cao</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/mucangchai-terraces.jpeg" download="mucangchai-terraces.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-8">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-10">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="photo-10" aria-label="Chi tiết Đồi Thông Sương Mù Đà Lạt">
+    <a class="modal-shade" href="#gallery" aria-label="Đóng cửa sổ"></a>
+    <div class="modal-window">
+      <a class="modal-close" href="#gallery" aria-label="Đóng">×</a>
+      <div class="modal-media"><img src="assets/dalat-pinehills.jpeg" alt="Đồi Thông Sương Mù Đà Lạt" /></div>
+      <div class="modal-info">
+        <span class="overline">HỒ SƠ TÁC PHẨM · VF-10</span>
+        <h2>Đồi Thông Sương Mù Đà Lạt</h2>
+        <p class="modal-desc">Các lớp đồi thông đan xen trong màn sương sớm tinh khôi của cao nguyên Lâm Viên với bảng màu lam lục dịu mắt.</p>
+        <dl class="spec-list">
+          <dt>Địa điểm</dt><dd>Lâm Đồng</dd>
+          <dt>Vùng chủ đề</dt><dd>Cao nguyên &amp; Núi</dd>
+          <dt>Thời điểm</dt><dd>2026</dd>
+          <dt>Góc chụp</dt><dd>Bình minh sườn đồi</dd>
+          <dt>Định dạng</dt><dd>SVG cục bộ (800 × 600)</dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn btn-primary" href="assets/dalat-pinehills.jpeg" download="dalat-pinehills.jpeg">↓ Tải file JPEG</a>
+          <div class="modal-pager">
+            <a class="pager-link" href="#photo-9">← Ảnh trước</a>
+            <a class="pager-link" href="#photo-1">Ảnh tiếp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
