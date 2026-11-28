@@ -27,7 +27,7 @@ WD-Lab03/
 └── Bao_Cao/                    # Báo cáo Word & Markdown kèm đầy đủ minh chứng S1-S9
     ├── 24110181_TranNguyenMinhKhang_WD-Lab03.docx
     ├── 24110181_TranNguyenMinhKhang_WD-Lab03_Phan1_VietFrame.md
-    └── minh_chung/
+
 ```
 
 ## Hướng dẫn chạy thử nghiệm ngoại tuyến (Offline)
